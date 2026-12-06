@@ -47,7 +47,7 @@ Portugal WhatsApp: +351 920011961
 https://wa.me/351920011961
 
 Germany WhatsApp: +49 17434251299
-https://wa.me/4917434251299
+https://wa.me/4917634251299
 
 🌐 Website Languages
 

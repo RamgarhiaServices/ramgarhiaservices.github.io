@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ramgarhia International Services – independent document, consular and travel assistance across Europe.">
+  <title>Ramgarhia International Services</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="topbar">From Punjab to Europe • Your Trusted International Services Partner</div>
+
+  <header class="header">
+    <a class="brand" href="index.html">
+      <span class="brand-icon">R</span>
+      <span>RAMGARHIA INTERNATIONAL SERVICES
+        <small>YOUR DOCUMENT PARTNER – ANYWHERE IN EUROPE</small>
+      </span>
+    </a>
+    <button class="menu-button" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#services" data-en="Services" data-pa="ਸੇਵਾਵਾਂ" data-pt="Serviços" data-de="Leistungen">Services</a>
+      <a href="#about" data-en="About us" data-pa="ਸਾਡੇ ਬਾਰੇ" data-pt="Sobre nós" data-de="Über uns">About us</a>
+      <a href="#contact" data-en="Contact" data-pa="ਸੰਪਰਕ" data-pt="Contacto" data-de="Kontakt">Contact</a>
+      <select id="language" aria-label="Website language" onchange="changeLanguage(this.value)">
+        <option value="en">English</option>
+        <option value="pa">ਪੰਜਾਬੀ</option>
+        <option value="pt">Português</option>
+        <option value="de">Deutsch</option>
+      </select>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">INDEPENDENT DOCUMENT & TRAVEL ASSISTANCE</span>
+        <h1 data-en="From Punjab to Europe – We Help You Navigate the Paperwork"
+            data-pa="ਪੰਜਾਬ ਤੋਂ ਯੂਰਪ ਤੱਕ – ਦਸਤਾਵੇਜ਼ਾਂ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ"
+            data-pt="Do Punjab à Europa – Ajudamos com a documentação"
+            data-de="Vom Punjab nach Europa – Wir helfen bei Ihren Dokumenten">
+          From Punjab to Europe – We Help You Navigate the Paperwork
+        </h1>
+        <p data-en="Independent guidance for Indian, Portuguese, German and Europe-wide document enquiries."
+           data-pa="ਭਾਰਤੀ, ਪੁਰਤਗਾਲੀ, ਜਰਮਨ ਅਤੇ ਯੂਰਪ ਭਰ ਦੇ ਦਸਤਾਵੇਜ਼ਾਂ ਲਈ ਸੁਤੰਤਰ ਮਾਰਗਦਰਸ਼ਨ।"
+           data-pt="Orientação independente para documentos indianos, portugueses, alemães e europeus."
+           data-de="Unabhängige Orientierung zu indischen, portugiesischen, deutschen und europaweiten Dokumenten.">
+          Independent guidance for Indian, Portuguese, German and Europe-wide document enquiries.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn gold" href="#services">Explore services</a>
+          <a class="btn outline" href="#contact">Contact us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading">
+        <span class="eyebrow dark">WHAT WE OFFER</span>
+        <h2>Our Services</h2>
+        <p>Choose any service. Every service opens its own dedicated webpage.</p>
+      </div>
+
+      <div id="serviceCategories"></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <span class="eyebrow dark">WHO WE ARE</span>
+      <h2>About Ramgarhia International Services</h2>
+      <p>Ramgarhia International Services provides independent guidance and enquiry assistance for people dealing with documents and public-service processes in India, Portugal, Germany and across Europe.</p>
+      <p>We help customers understand general requirements, identify official information sources and prepare questions before contacting the relevant authority.</p>
+      <div class="notice">
+        We are an independent private service. We are not a government department, embassy, consulate, immigration authority or official representative. We do not guarantee appointments, approvals or processing times.
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <span class="eyebrow">GET IN TOUCH</span>
+      <h2>How can we help you?</h2>
+      <p>Tell us what document or service you need help understanding.</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="https://wa.me/4917634251299" target="_blank" rel="noopener">
+          <span>🇩🇪</span><strong>Germany WhatsApp</strong><small>+49 176 34251299</small>
+        </a>
+        <a class="contact-card" href="https://wa.me/351920011961" target="_blank" rel="noopener">
+          <span>🇵🇹</span><strong>Portugal WhatsApp</strong><small>+351 920 011 961</small>
+        </a>
+      </div>
+      <p class="privacy-note">Please do not send passport scans, identity documents, bank details or payment-card information through WhatsApp.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <strong>RAMGARHIA INTERNATIONAL SERVICES</strong>
+    <p>From Punjab to Europe – Your Trusted International Services Partner</p>
+    <p>Independent assistance only. Not a government office or authority.</p>
+    <small>© 2026 Ramgarhia International Services</small>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,72 +1,576 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Independent document and application assistance for India, Portugal and Germany. Ramgarhia International Services, Frankfurt am Main.">
-  <meta name="theme-color" content="#101d35">
-  <title>Ramgarhia International Services | Your Document Partner</title>
-  <style>
-    :root{--navy:#101d35;--navy2:#182b4b;--gold:#d8b46a;--cream:#f7f5ef;--ink:#172238;--muted:#667085;--white:#fff;--line:#e7e4dc;--green:#167b54}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
-    a{color:inherit} .wrap{width:min(1120px,92%);margin:auto}.topbar{background:#0b1528;color:#e8eaf0;font-size:13px;padding:9px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    header{background:var(--navy);color:#fff;border-bottom:1px solid #293b59;position:sticky;top:0;z-index:10}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.mark{width:44px;height:44px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:22px}.brand-name{font-weight:750;letter-spacing:.03em;font-size:15px;line-height:1.25}.brand-name small{display:block;color:var(--gold);font-size:10px;letter-spacing:.18em;margin-top:4px}.navlinks{display:flex;gap:20px;align-items:center}.navlinks a{text-decoration:none;color:#e7eaf1;font-size:13px}.navlinks a:hover{color:var(--gold)}.navcta{background:var(--gold);color:var(--navy)!important;padding:10px 15px;border-radius:7px;font-weight:700}
-    .hero{background:radial-gradient(ellipse at 80% 10%,#2a4268 0%,transparent 40%),linear-gradient(125deg,var(--navy),#172a49);color:white;padding:84px 0 76px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:52px}.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.hero h1{font-size:clamp(38px,5vw,62px);line-height:1.08;letter-spacing:-.04em;margin:16px 0 20px;max-width:680px}.hero h1 span{color:var(--gold)}.hero p{color:#d5dce8;max-width:560px;font-size:17px}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:8px;padding:13px 19px;font-weight:750;font-size:14px;border:1px solid transparent;cursor:pointer}.btn-gold{background:var(--gold);color:var(--navy)}.btn-outline{border-color:#71809a;color:white;background:transparent}.hero-art{min-height:290px;display:grid;place-items:center;position:relative}.globe{width:245px;height:245px;border:1px solid #71809a;border-radius:50%;display:grid;place-items:center;position:relative;color:var(--gold);font-size:84px;background:linear-gradient(135deg,#203858,#14233c);box-shadow:0 25px 70px #080f1f66}.globe:before,.globe:after{content:"";position:absolute;border:1px solid #71809a66;border-radius:50%;inset:22px 65px}.globe:after{inset:65px 22px}.orbit{position:absolute;width:310px;height:125px;border:1px solid #d8b46a66;border-radius:50%;transform:rotate(-25deg)}.flagrow{position:absolute;bottom:2px;background:#0b1528;border:1px solid #334662;border-radius:100px;padding:10px 22px;font-size:24px;letter-spacing:8px}
-    .trust{background:var(--cream);padding:22px 0}.trust .wrap{display:flex;justify-content:center;gap:30px;flex-wrap:wrap;color:#4b5565;font-size:13px;font-weight:650}.trust span{display:flex;gap:8px;align-items:center}.section{padding:76px 0}.section.soft{background:var(--cream)}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head h2{font-size:clamp(28px,3vw,40px);line-height:1.15;margin:10px 0 14px;letter-spacing:-.03em}.section-head p{color:var(--muted);margin:0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{border:1px solid var(--line);border-radius:14px;padding:25px;background:white;box-shadow:0 8px 26px #14233c08}.service .icon{width:48px;height:48px;border-radius:12px;background:#f3ead7;color:#9b752f;display:grid;place-items:center;font-size:24px}.service h3{margin:17px 0 10px;font-size:20px}.service ul{padding-left:19px;color:#596579;font-size:14px;margin:0}.service li{margin:6px 0}.tag{display:inline-block;margin-top:16px;font-size:11px;color:#8a6a2c;background:#f8f1e2;padding:5px 9px;border-radius:30px;font-weight:800;letter-spacing:.06em}
-    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.step{padding:20px;border-left:2px solid var(--gold)}.step b{font-size:12px;color:#a27b35;letter-spacing:.12em}.step h3{margin:8px 0}.step p{margin:0;color:var(--muted);font-size:14px}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;align-items:start}.contact-copy h2{font-size:38px;line-height:1.12;margin:12px 0}.contact-copy p{color:var(--muted)}.contact-box{background:white;border:1px solid var(--line);border-radius:14px;padding:28px;box-shadow:0 12px 32px #14233c0a}.field{margin-bottom:15px}.field label{display:block;font-size:13px;font-weight:750;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;border:1px solid #d9dce2;border-radius:8px;padding:12px 13px;font:inherit;font-size:14px;background:#fff}.field textarea{min-height:110px;resize:vertical}.form-note{font-size:12px;color:var(--muted);margin:12px 0 0}.contact-links{display:grid;gap:12px;margin-top:24px}.contact-link{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #dfe4e9;border-radius:10px;padding:14px;text-decoration:none;background:white}.contact-link strong{display:block;font-size:14px}.contact-link small{display:block;color:var(--muted);font-size:12px}.wa{color:var(--green);font-weight:800;font-size:13px;white-space:nowrap}
-    .disclaimer{font-size:12px;color:#697386;background:#f7f8fa;border-top:1px solid #e6e8ec;border-bottom:1px solid #e6e8ec;padding:18px 0}.footer{background:#0b1528;color:#d9dfeb;padding:30px 0}.footer-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}.footer .brand-name{color:white}.footer p{font-size:12px;color:#aeb8c8;margin:8px 0}.footer-links{display:flex;gap:18px;flex-wrap:wrap;font-size:12px}.footer-links a{color:#d9dfeb;text-decoration:none}.floatwa{position:fixed;right:18px;bottom:18px;background:#1a9b67;color:white;text-decoration:none;border-radius:50px;padding:14px 18px;font-weight:800;font-size:13px;box-shadow:0 8px 28px #0003;z-index:20}
-    @media(max-width:850px){.navlinks{gap:12px}.navlinks a:not(.navcta){display:none}.hero-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:60px 0}.hero-art{min-height:240px}.globe{width:190px;height:190px;font-size:65px}.orbit{width:250px;height:105px}.services{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr;gap:10px}}
-    @media(max-width:560px){.topbar .wrap{justify-content:center;text-align:center}.brand-name{font-size:13px}.nav{padding:12px 0}.navcta{padding:9px 11px;font-size:12px}.hero h1{font-size:39px}.hero p{font-size:15px}.services{grid-template-columns:1fr}.section{padding:56px 0}.section-head{margin-bottom:28px}.contact-box{padding:20px}.trust .wrap{gap:12px}.trust span{font-size:12px}.footer-grid{align-items:flex-start;flex-direction:column}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101e38">
+<title>Ramgarhia International Services | Punjab to Europe</title>
+<meta name="description" content="Independent passport, OCI, PCC, documentation and travel assistance from Punjab to Europe. Serving India, Portugal, Germany and Europe.">
+
+<style>
+:root {
+  --navy:#101e38;
+  --navy2:#192d4c;
+  --gold:#d8b66c;
+  --cream:#f8f6f0;
+  --white:#ffffff;
+  --text:#263348;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:#fff;
+  line-height:1.65;
+}
+a {text-decoration:none;color:inherit}
+button {font:inherit;cursor:pointer}
+header {
+  background:var(--navy);
+  color:white;
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 3px 15px #0002;
+}
+.nav {
+  max-width:1200px;
+  margin:auto;
+  padding:15px 22px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.brand {
+  font-family:Georgia,serif;
+  font-size:21px;
+  font-weight:bold;
+  color:var(--gold);
+  line-height:1.2;
+}
+.brand small {
+  display:block;
+  color:white;
+  font:10px Arial;
+  letter-spacing:2px;
+  margin-top:5px;
+}
+.nav-right {
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+nav {display:flex;gap:18px;font-size:13px}
+nav a:hover {color:var(--gold)}
+select {
+  padding:9px;
+  border-radius:7px;
+  border:1px solid var(--gold);
+  background:var(--navy2);
+  color:white;
+  max-width:145px;
+}
+.hero {
+  background:linear-gradient(110deg,#101e38f5,#101e38d9),
+  url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85') center/cover;
+  color:white;
+  padding:100px 22px 95px;
+}
+.hero-inner {max-width:1150px;margin:auto}
+.eyebrow {
+  color:var(--gold);
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font-size:12px;
+  font-weight:bold;
+}
+h1 {
+  font-family:Georgia,serif;
+  font-size:clamp(38px,6vw,68px);
+  line-height:1.12;
+  max-width:760px;
+  margin:20px 0;
+}
+.hero p {max-width:650px;color:#e5e9ef;font-size:18px}
+.flags {font-size:25px;margin:25px 0}
+.actions {display:flex;gap:13px;flex-wrap:wrap;margin-top:25px}
+.btn {
+  display:inline-block;
+  padding:13px 23px;
+  border-radius:7px;
+  font-weight:bold;
+  font-size:14px;
+}
+.gold-btn {background:var(--gold);color:var(--navy)}
+.outline-btn {border:1px solid var(--gold);color:white}
+.section {padding:75px 22px}
+.section-inner {max-width:1150px;margin:auto}
+.section-head {text-align:center;margin-bottom:38px}
+.section-head h2 {
+  font-family:Georgia,serif;
+  font-size:clamp(29px,4vw,42px);
+  color:var(--navy);
+}
+.section-head p {color:#687386;margin-top:10px}
+.gold-line {width:55px;height:3px;background:var(--gold);margin:15px auto}
+.story {
+  background:var(--cream);
+}
+.story-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+  align-items:center;
+}
+.story h2 {
+  color:var(--navy);
+  font: bold 38px Georgia,serif;
+  margin-bottom:18px;
+}
+.story-image {
+  min-height:310px;
+  border-radius:15px;
+  background:linear-gradient(#101e3830,#101e3830),
+  url('https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=1000&q=85') center/cover;
+}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.card {
+  padding:27px 23px;
+  border:1px solid #e8e5de;
+  border-radius:12px;
+  background:white;
+  box-shadow:0 5px 20px #10203a08;
+  transition:.2s;
+}
+.card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 12px 28px #10203a15;
+  border-color:var(--gold);
+}
+.card-icon {font-size:32px;margin-bottom:12px}
+.card h3 {color:var(--navy);font-size:19px;margin-bottom:10px}
+.card p {font-size:14px;color:#667085}
+.country {
+  background:var(--navy);
+  color:white;
+}
+.country .section-head h2 {color:white}
+.country .section-head p {color:#d5dce7}
+.country-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+}
+.country-item {
+  border:1px solid #ffffff35;
+  padding:24px 12px;
+  text-align:center;
+  border-radius:10px;
+}
+.country-item strong {display:block;margin-top:9px}
+.country-item span {font-size:36px}
+.steps {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.step {text-align:center;padding:25px}
+.step-number {
+  width:48px;height:48px;
+  border-radius:50%;
+  display:grid;place-items:center;
+  background:var(--gold);
+  color:var(--navy);
+  font-weight:bold;
+  font-size:20px;
+  margin:0 auto 15px;
+}
+.contact {
+  background:var(--cream);
+}
+.contact-box {
+  background:var(--navy);
+  color:white;
+  padding:40px;
+  border-radius:15px;
+  text-align:center;
+}
+.contact-box h2 {
+  color:var(--gold);
+  font:36px Georgia,serif;
+  margin-bottom:12px;
+}
+.whatsapp-links {
+  display:flex;justify-content:center;
+  gap:15px;flex-wrap:wrap;margin-top:25px;
+}
+.wa {
+  display:inline-block;
+  background:#1caa67;
+  padding:13px 19px;
+  border-radius:7px;
+  font-weight:bold;
+}
+footer {
+  background:#0b1528;
+  color:#c8d0dd;
+  text-align:center;
+  padding:30px 20px;
+  font-size:13px;
+}
+footer strong {color:var(--gold)}
+.disclaimer {font-size:12px;margin-top:15px;color:#9eabbc}
+@media(max-width:850px) {
+  nav {display:none}
+  .story-grid {grid-template-columns:1fr}
+  .cards {grid-template-columns:repeat(2,1fr)}
+  .country-grid {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:520px) {
+  .nav {padding:13px}
+  .brand {font-size:16px}
+  .brand small {font-size:8px}
+  .nav-right {gap:5px}
+  select {font-size:11px;max-width:115px;padding:8px 4px}
+  .hero {padding:75px 20px}
+  .hero p {font-size:16px}
+  .section {padding:55px 18px}
+  .cards,.steps {grid-template-columns:1fr}
+  .contact-box {padding:28px 17px}
+  .contact-box h2 {font-size:29px}
+}
+</style>
 </head>
+
 <body>
-  <div class="topbar"><div class="wrap"><span>Independent Document & Application Assistance</span><span>Frankfurt am Main, Germany</span></div></div>
-  <header><div class="wrap nav">
-    <a class="brand" href="#home" aria-label="Ramgarhia International Services home"><span class="mark">✈</span><span class="brand-name">RAMGARHIA INTERNATIONAL SERVICES<small>YOUR DOCUMENT PARTNER</small></span></a>
-    <nav class="navlinks" aria-label="Main navigation"><a href="#services">Services</a><a href="#how">How it works</a><a href="#contact">Contact</a><a class="navcta" href="#contact">Enquire Now</a></nav>
-  </div></header>
-  <main>
-    <section class="hero" id="home"><div class="wrap hero-grid">
-      <div><div class="eyebrow">India · Portugal · Germany</div><h1>Your Document Partner <span>Anywhere in Europe</span></h1><p>Practical assistance with document preparation, application guidance and everyday paperwork across borders.</p><div class="buttons"><a class="btn btn-gold" href="#services">Explore Services</a><a class="btn btn-outline" href="#contact">Contact Us</a></div></div>
-      <div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="globe">◎</div><div class="flagrow">🇮🇳 🇵🇹 🇩🇪</div></div>
-    </div></section>
-    <section class="trust"><div class="wrap"><span>✓ Clear guidance</span><span>✓ Personal assistance</span><span>✓ Three-country support</span><span>✓ English communication</span></div></section>
-    <section class="section" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">Our Services</div><h2>Support with your important documents</h2><p>Choose the service you need. We can explain the process and help you prepare the required information and paperwork.</p></div>
-      <div class="services">
-        <article class="service"><div class="icon">🇮🇳</div><h3>Indian Embassy Services</h3><ul><li>Passport renewal and new passport assistance</li><li>OCI card application assistance</li><li>Passport surrender guidance</li><li>Police Clearance Certificate (PCC)</li><li>Indian visa assistance</li></ul><span class="tag">INDIA</span></article>
-        <article class="service"><div class="icon">🇵🇹</div><h3>AIMA Portugal</h3><ul><li>Visa application assistance</li><li>Residence permit support</li><li>Renewal process assistance</li><li>Document checklist guidance</li></ul><span class="tag">PORTUGAL</span></article>
-        <article class="service"><div class="icon">🧾</div><h3>IRS & Finanças</h3><ul><li>IRS tax declaration assistance</li><li>Finanças portal guidance</li><li>Help understanding document requirements</li></ul><span class="tag">PORTUGAL</span></article>
-        <article class="service"><div class="icon">📄</div><h3>IRN & Civil Registry</h3><ul><li>IRN process guidance</li><li>Civil registry document assistance</li><li>Birth and marriage document guidance</li></ul><span class="tag">PORTUGAL</span></article>
-        <article class="service"><div class="icon">🪪</div><h3>Portugal Personal Numbers</h3><ul><li>NIF assistance</li><li>NISS (Social Security) guidance</li><li>SNS (Health Number) assistance</li></ul><span class="tag">PORTUGAL</span></article>
-        <article class="service"><div class="icon">🌐</div><h3>Translation & Documents</h3><ul><li>Document translation coordination</li><li>General document assistance</li><li>Apostille and legalisation guidance</li><li>Application form support</li></ul><span class="tag">EUROPE</span></article>
-      </div>
-    </div></section>
-    <section class="section soft" id="how"><div class="wrap"><div class="section-head"><div class="eyebrow">Simple Process</div><h2>How it works</h2><p>Get in touch and tell us what you need. We’ll explain the next steps before you proceed.</p></div><div class="steps">
-      <div class="step"><b>STEP 01</b><h3>Send an enquiry</h3><p>Choose a service and tell us briefly what assistance you are looking for.</p></div>
-      <div class="step"><b>STEP 02</b><h3>Get guidance</h3><p>We’ll help you understand the process, checklist and relevant official source.</p></div>
-      <div class="step"><b>STEP 03</b><h3>Prepare your documents</h3><p>Get help organising information and paperwork for your own application.</p></div>
-    </div></div></section>
-    <section class="section" id="contact"><div class="wrap contact-grid">
-      <div class="contact-copy"><div class="eyebrow">Contact Us</div><h2>Tell us what you need help with.</h2><p>Send an enquiry through WhatsApp. Select a service and the form will prepare a message for you to review and send.</p>
-        <div class="contact-links"><a class="contact-link" href="https://wa.me/351920011961" target="_blank" rel="noopener"><span><strong>🇵🇹 Portugal WhatsApp</strong><small>+351 920011961</small></span><span class="wa">Message ↗</span></a><a class="contact-link" href="https://wa.me/4917634251299" target="_blank" rel="noopener"><span><strong>🇩🇪 Germany WhatsApp</strong><small>+49 17634251299</small></span><span class="wa">Message ↗</span></a></div>
-      </div>
-      <form class="contact-box" id="enquiryForm"><div class="field"><label for="name">Your name</label><input id="name" name="name" required placeholder="Enter your name"></div><div class="field"><label for="country">Your country</label><input id="country" name="country" placeholder="e.g. Germany"></div><div class="field"><label for="service">Service you need</label><select id="service" name="service" required><option value="">Choose a service</option><option>Indian Embassy Services</option><option>AIMA Portugal</option><option>IRS / Finanças</option><option>IRN / Civil Registry</option><option>NIF / NISS / SNS</option><option>Document Translation</option><option>Apostille / Legalisation</option><option>General Document Assistance</option><option>Other</option></select></div><div class="field"><label for="message">Your enquiry</label><textarea id="message" name="message" required placeholder="Briefly describe what you need..."></textarea></div><button class="btn btn-gold" type="submit">Prepare WhatsApp Enquiry</button><p class="form-note">This form does not upload or store your details. It opens WhatsApp with a draft message for you to check and send. Please do not send sensitive document scans through this website.</p></form>
-    </div></section>
-    <div class="disclaimer"><div class="wrap"><strong>Important:</strong> Ramgarhia International Services is an independent assistance service and is not affiliated with or endorsed by any embassy, AIMA, IRN, Finanças or government authority. Official decisions are made only by the relevant authorities. Tax, legal and certified translation services are provided only where appropriately qualified or authorised; otherwise, we offer general assistance or coordinate with qualified providers.</div></div>
-  </main>
-  <footer class="footer"><div class="wrap footer-grid"><div><a class="brand" href="#home"><span class="mark">✈</span><span class="brand-name">RAMGARHIA INTERNATIONAL SERVICES<small>YOUR DOCUMENT PARTNER – ANYWHERE IN EUROPE</small></span></a><p>Frankfurt am Main, Germany</p></div><div class="footer-links"><a href="#services">Services</a><a href="#contact">Contact</a><a href="#privacy">Privacy</a></div><p>© <span id="year"></span> Ramgarhia International Services</p></div></footer>
-  <a class="floatwa" href="https://wa.me/4917634251299" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp ↗</a>
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    document.getElementById('enquiryForm').addEventListener('submit', function(e){
-      e.preventDefault();
-      const name=document.getElementById('name').value.trim();
-      const country=document.getElementById('country').value.trim();
-      const service=document.getElementById('service').value;
-      const message=document.getElementById('message').value.trim();
-      const text=`Hello Ramgarhia International Services,\n\nMy name is ${name}.\nCountry: ${country || 'Not specified'}\nService: ${service}\nEnquiry: ${message}\n\nPlease let me know the next steps. Thank you.`;
-      window.open('https://wa.me/4917634251299?text='+encodeURIComponent(text),'_blank','noopener');
-    });
-  </script>
+
+<header>
+<div class="nav">
+  <a class="brand" href="#home">
+    RAMGARHIA
+    <small>INTERNATIONAL SERVICES</small>
+  </a>
+
+  <div class="nav-right">
+    <nav>
+      <a href="#home" data-t="home">Home</a>
+      <a href="#services" data-t="services">Services</a>
+      <a href="#countries" data-t="countries">Countries</a>
+      <a href="#travel" data-t="travel">Travel</a>
+      <a href="#contact" data-t="contact">Contact</a>
+    </nav>
+
+    <select id="language" aria-label="Choose language">
+      <option value="en">🇬🇧 English</option>
+      <option value="pa">🇮🇳 ਪੰਜਾਬੀ</option>
+      <option value="pt">🇵🇹 Português</option>
+      <option value="de">🇩🇪 Deutsch</option>
+    </select>
+  </div>
+</div>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-inner">
+  <div class="eyebrow" data-t="eyebrow">YOUR DOCUMENT PARTNER – ANYWHERE IN EUROPE</div>
+  <h1 data-t="headline">Your Global Journey Starts Here</h1>
+  <p data-t="intro">Trusted document and travel assistance from Punjab to Europe. We help make your international journey easier.</p>
+  <div class="flags">🇮🇳　 🇵🇹　 🇩🇪　 🌍</div>
+  <div class="actions">
+    <a class="btn gold-btn" href="#services" data-t="explore">Explore Services</a>
+    <a class="btn outline-btn" href="#contact" data-t="getintouch">Get in Touch</a>
+  </div>
+</div>
+</section>
+
+<section class="section story">
+<div class="section-inner story-grid">
+  <div>
+    <div class="eyebrow" data-t="ourstory">OUR JOURNEY</div>
+    <h2 data-t="storytitle">From Punjab to Europe</h2>
+    <p data-t="storytext">Our aim is to connect people with reliable document and travel assistance. From Punjab and India to Portugal, Germany and across Europe, we help customers understand application processes and documentation requirements.</p>
+    <br>
+    <p data-t="storytext2">Personal attention, clear guidance and international support — all in one place.</p>
+  </div>
+  <div class="story-image" role="img" aria-label="Punjab and international travel"></div>
+</div>
+</section>
+
+<section class="section" id="services">
+<div class="section-inner">
+  <div class="section-head">
+    <h2 data-t="servicetitle">Our Services</h2>
+    <div class="gold-line"></div>
+    <p data-t="servicesub">Assistance for your documents, applications and travel needs.</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">🇮🇳</div>
+      <h3 data-t="india">Punjab & India Services</h3>
+      <p data-t="indiadesc">Indian passport, renewal, OCI card, PCC, surrender certificate, visa and consular documentation assistance.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🇵🇹</div>
+      <h3 data-t="portugal">Portugal Services</h3>
+      <p data-t="portugaldesc">AIMA application guidance, NIF, NISS, SNS, IRS, Finanças, civil registry and document assistance.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🇩🇪</div>
+      <h3 data-t="germany">Germany Services</h3>
+      <p data-t="germanydesc">Anmeldung guidance, Tax ID information, EU citizen documentation and certificate assistance.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🌍</div>
+      <h3 data-t="europe">Europe-Wide Assistance</h3>
+      <p data-t="europedesc">Indian passport, OCI, PCC, consular assistance, translation and document enquiries across Europe.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">📄</div>
+      <h3 data-t="translation">Translation & Apostille</h3>
+      <p data-t="translationdesc">Enquiries and guidance for translations, certificates, apostille and legalisation.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🤝</div>
+      <h3 data-t="personal">Personal Assistance</h3>
+      <p data-t="personaldesc">Contact us to explain your requirements and receive guidance about the next steps.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="section country" id="countries">
+<div class="section-inner">
+  <div class="section-head">
+    <h2 data-t="where">Serving Customers Across Borders</h2>
+    <div class="gold-line"></div>
+    <p data-t="whereintro">Support connecting India with Europe.</p>
+  </div>
+  <div class="country-grid">
+    <div class="country-item"><span>🇮🇳</span><strong>India & Punjab</strong></div>
+    <div class="country-item"><span>🇵🇹</span><strong>Portugal</strong></div>
+    <div class="country-item"><span>🇩🇪</span><strong>Germany</strong></div>
+    <div class="country-item"><span>🌍</span><strong>Other Europe</strong></div>
+  </div>
+</div>
+</section>
+
+<section class="section" id="travel">
+<div class="section-inner">
+  <div class="section-head">
+    <h2 data-t="traveltitle">Travel Services</h2>
+    <div class="gold-line"></div>
+    <p data-t="travelsub">Tell us about your travel plans and request assistance.</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">✈️</div>
+      <h3 data-t="flights">Flight Enquiries</h3>
+      <p data-t="flightdesc">One-way, return and multi-city flight booking enquiries.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🏨</div>
+      <h3 data-t="hotels">Hotel Enquiries</h3>
+      <p data-t="hoteldesc">Ask about hotel stays, destinations and accommodation.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🧳</div>
+      <h3 data-t="packages">Holiday Packages</h3>
+      <p data-t="packagedesc">Get in touch about holidays and travel packages.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="section story">
+<div class="section-inner">
+  <div class="section-head">
+    <h2 data-t="how">How It Works</h2>
+    <div class="gold-line"></div>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-number">1</div>
+      <h3 data-t="step1">Contact Us</h3>
+      <p data-t="step1desc">Tell us which service you need.</p>
+    </div>
+    <div class="step">
+      <div class="step-number">2</div>
+      <h3 data-t="step2">Share Your Requirements</h3>
+      <p data-t="step2desc">Explain your situation and country.</p>
+    </div>
+    <div class="step">
+      <div class="step-number">3</div>
+      <h3 data-t="step3">Receive Guidance</h3>
+      <p data-t="step3desc">We explain the assistance and next steps.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="section contact" id="contact">
+<div class="section-inner">
+  <div class="contact-box">
+    <h2 data-t="contacttitle">Let's Talk About Your Requirements</h2>
+    <p data-t="contactdesc">Contact our team for document and travel enquiries.</p>
+    <div class="whatsapp-links">
+      <a class="wa" href="https://wa.me/351920011961" target="_blank" rel="noopener">🇵🇹 Portugal WhatsApp</a>
+      <a class="wa" href="https://wa.me/4917634251299" target="_blank" rel="noopener">🇩🇪 Germany WhatsApp</a>
+    </div>
+    <p style="margin-top:20px;font-size:13px">Portugal: +351 920011961</p>
+    <p style="font-size:13px">Germany: +49 17634251299</p>
+  </div>
+</div>
+</section>
+
+<footer>
+  <strong>RAMGARHIA INTERNATIONAL SERVICES</strong>
+  <p data-t="tagline">Your Document Partner – Anywhere in Europe</p>
+  <p style="margin-top:12px">Frankfurt am Main, Germany</p>
+  <p class="disclaimer" data-t="disclaimer">Independent assistance service. We are not affiliated with any government, embassy or consulate. We do not guarantee application approval. Final decisions are made by the relevant official authorities.</p>
+  <p style="margin-top:18px">© 2026 Ramgarhia International Services</p>
+</footer>
+
+<script>
+const translations = {
+en: {
+home:"Home",services:"Services",countries:"Countries",travel:"Travel",contact:"Contact",
+eyebrow:"YOUR DOCUMENT PARTNER – ANYWHERE IN EUROPE",
+headline:"Your Global Journey Starts Here",
+intro:"Trusted document and travel assistance from Punjab to Europe. We help make your international journey easier.",
+explore:"Explore Services",getintouch:"Get in Touch",
+ourstory:"OUR JOURNEY",storytitle:"From Punjab to Europe",
+storytext:"Our aim is to connect people with reliable document and travel assistance. From Punjab and India to Portugal, Germany and across Europe, we help customers understand application processes and documentation requirements.",
+storytext2:"Personal attention, clear guidance and international support — all in one place.",
+servicetitle:"Our Services",servicesub:"Assistance for your documents, applications and travel needs.",
+india:"Punjab & India Services",indiadesc:"Indian passport, renewal, OCI card, PCC, surrender certificate, visa and consular documentation assistance.",
+portugal:"Portugal Services",portugaldesc:"AIMA application guidance, NIF, NISS, SNS, IRS, Finanças, civil registry and document assistance.",
+germany:"Germany Services",germanydesc:"Anmeldung guidance, Tax ID information, EU citizen documentation and certificate assistance.",
+europe:"Europe-Wide Assistance",europedesc:"Indian passport, OCI, PCC, consular assistance, translation and document enquiries across Europe.",
+translation:"Translation & Apostille",translationdesc:"Enquiries and guidance for translations, certificates, apostille and legalisation.",
+personal:"Personal Assistance",personaldesc:"Contact us to explain your requirements and receive guidance about the next steps.",
+where:"Serving Customers Across Borders",whereintro:"Support connecting India with Europe.",
+traveltitle:"Travel Services",travelsub:"Tell us about your travel plans and request assistance.",
+flights:"Flight Enquiries",flightdesc:"One-way, return and multi-city flight booking enquiries.",
+hotels:"Hotel Enquiries",hoteldesc:"Ask about hotel stays, destinations and accommodation.",
+packages:"Holiday Packages",packagedesc:"Get in touch about holidays and travel packages.",
+how:"How It Works",step1:"Contact Us",step1desc:"Tell us which service you need.",step2:"Share Your Requirements",step2desc:"Explain your situation and country.",step3:"Receive Guidance",step3desc:"We explain the assistance and next steps.",
+contacttitle:"Let's Talk About Your Requirements",contactdesc:"Contact our team for document and travel enquiries.",
+tagline:"Your Document Partner – Anywhere in Europe",
+disclaimer:"Independent assistance service. We are not affiliated with any government, embassy or consulate. We do not guarantee application approval. Final decisions are made by the relevant official authorities."
+},
+pa: {
+home:"ਮੁੱਖ ਪੰਨਾ",services:"ਸੇਵਾਵਾਂ",countries:"ਦੇਸ਼",travel:"ਯਾਤਰਾ",contact:"ਸੰਪਰਕ",
+eyebrow:"ਯੂਰਪ ਵਿੱਚ ਕਿਤੇ ਵੀ — ਤੁਹਾਡਾ ਦਸਤਾਵੇਜ਼ੀ ਸਾਥੀ",
+headline:"ਤੁਹਾਡਾ ਵਿਦੇਸ਼ੀ ਸਫ਼ਰ ਇੱਥੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ",
+intro:"ਪੰਜਾਬ ਤੋਂ ਯੂਰਪ ਤੱਕ ਦਸਤਾਵੇਜ਼ਾਂ ਅਤੇ ਯਾਤਰਾ ਲਈ ਭਰੋਸੇਯੋਗ ਸਹਾਇਤਾ। ਅਸੀਂ ਤੁਹਾਡਾ ਅੰਤਰਰਾਸ਼ਟਰੀ ਸਫ਼ਰ ਆਸਾਨ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਾਂ।",
+explore:"ਸੇਵਾਵਾਂ ਵੇਖੋ",getintouch:"ਸੰਪਰਕ ਕਰੋ",
+ourstory:"ਸਾਡਾ ਸਫ਼ਰ",storytitle:"ਪੰਜਾਬ ਤੋਂ ਯੂਰਪ ਤੱਕ",
+storytext:"ਸਾਡਾ ਉਦੇਸ਼ ਲੋਕਾਂ ਨੂੰ ਭਰੋਸੇਯੋਗ ਦਸਤਾਵੇਜ਼ੀ ਅਤੇ ਯਾਤਰਾ ਸਹਾਇਤਾ ਨਾਲ ਜੋੜਨਾ ਹੈ। ਪੰਜਾਬ ਅਤੇ ਭਾਰਤ ਤੋਂ ਪੁਰਤਗਾਲ, ਜਰਮਨੀ ਅਤੇ ਪੂਰੇ ਯੂਰਪ ਤੱਕ ਅਸੀਂ ਅਰਜ਼ੀਆਂ ਅਤੇ ਦਸਤਾਵੇਜ਼ਾਂ ਦੀ ਪ੍ਰਕਿਰਿਆ ਸਮਝਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਾਂ।",
+storytext2:"ਨਿੱਜੀ ਧਿਆਨ, ਸਪੱਸ਼ਟ ਜਾਣਕਾਰੀ ਅਤੇ ਅੰਤਰਰਾਸ਼ਟਰੀ ਸਹਾਇਤਾ — ਸਭ ਇੱਕ ਥਾਂ।",
+servicetitle:"ਸਾਡੀਆਂ ਸੇਵਾਵਾਂ",servicesub:"ਤੁਹਾਡੇ ਦਸਤਾਵੇਜ਼ਾਂ, ਅਰਜ਼ੀਆਂ ਅਤੇ ਯਾਤਰਾ ਲਈ ਸਹਾਇਤਾ।",
+india:"ਪੰਜਾਬ ਅਤੇ ਭਾਰਤ ਦੀਆਂ ਸੇਵਾਵਾਂ",indiadesc:"ਭਾਰਤੀ ਪਾਸਪੋਰਟ, ਨਵੀਨੀਕਰਨ, OCI ਕਾਰਡ, PCC, ਪਾਸਪੋਰਟ ਸਰੈਂਡਰ, ਵੀਜ਼ਾ ਅਤੇ ਕੌਂਸਲਰ ਦਸਤਾਵੇਜ਼ਾਂ ਵਿੱਚ ਸਹਾਇਤਾ।",
+portugal:"ਪੁਰਤਗਾਲ ਦੀਆਂ ਸੇਵਾਵਾਂ",portugaldesc:"AIMA ਅਰਜ਼ੀ ਮਾਰਗਦਰਸ਼ਨ, NIF, NISS, SNS, IRS, Finanças ਅਤੇ ਸਿਵਲ ਰਜਿਸਟਰੀ ਦਸਤਾਵੇਜ਼ਾਂ ਵਿੱਚ ਸਹਾਇਤਾ।",
+germany:"ਜਰਮਨੀ ਦੀਆਂ ਸੇਵਾਵਾਂ",germanydesc:"Anmeldung ਮਾਰਗਦਰਸ਼ਨ, Tax ID ਜਾਣਕਾਰੀ, EU ਨਾਗਰਿਕ ਦਸਤਾਵੇਜ਼ ਅਤੇ ਸਰਟੀਫਿਕੇਟ ਸਹਾਇਤਾ।",
+europe:"ਪੂਰੇ ਯੂਰਪ ਵਿੱਚ ਸਹਾਇਤਾ",europedesc:"ਯੂਰਪ ਭਰ ਵਿੱਚ ਭਾਰਤੀ ਪਾਸਪੋਰਟ, OCI, PCC, ਕੌਂਸਲਰ ਸਹਾਇਤਾ ਅਤੇ ਦਸਤਾਵੇਜ਼ਾਂ ਬਾਰੇ ਜਾਣਕਾਰੀ।",
+translation:"ਅਨੁਵਾਦ ਅਤੇ Apostille",translationdesc:"ਅਨੁਵਾਦ, ਸਰਟੀਫਿਕੇਟ, Apostille ਅਤੇ ਕਾਨੂੰਨੀ ਤਸਦੀਕ ਬਾਰੇ ਜਾਣਕਾਰੀ।",
+personal:"ਨਿੱਜੀ ਸਹਾਇਤਾ",personaldesc:"ਆਪਣੀ ਲੋੜ ਦੱਸਣ ਲਈ ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।",
+where:"ਵੱਖ-ਵੱਖ ਦੇਸ਼ਾਂ ਵਿੱਚ ਸੇਵਾਵਾਂ",whereintro:"ਭਾਰਤ ਨੂੰ ਯੂਰਪ ਨਾਲ ਜੋੜਨ ਵਾਲੀ ਸਹਾਇਤਾ।",
+traveltitle:"ਯਾਤਰਾ ਸੇਵਾਵਾਂ",travelsub:"ਆਪਣੀ ਯਾਤਰਾ ਬਾਰੇ ਦੱਸੋ ਅਤੇ ਸਹਾਇਤਾ ਮੰਗੋ।",
+flights:"ਫਲਾਈਟ ਬੁਕਿੰਗ ਪੁੱਛਗਿੱਛ",flightdesc:"ਇੱਕ ਪਾਸੇ, ਆਉਣ-ਜਾਣ ਅਤੇ ਕਈ ਸ਼ਹਿਰਾਂ ਦੀ ਫਲਾਈਟ ਬਾਰੇ ਪੁੱਛਗਿੱਛ।",
+hotels:"ਹੋਟਲ ਬੁਕਿੰਗ ਪੁੱਛਗਿੱਛ",hoteldesc:"ਹੋਟਲ, ਮੰਜ਼ਿਲ ਅਤੇ ਰਹਿਣ ਦੀ ਵਿਵਸਥਾ ਬਾਰੇ ਪੁੱਛੋ।",
+packages:"ਛੁੱਟੀਆਂ ਦੇ ਪੈਕੇਜ",packagedesc:"ਛੁੱਟੀਆਂ ਅਤੇ ਯਾਤਰਾ ਪੈਕੇਜਾਂ ਬਾਰੇ ਸੰਪਰਕ ਕਰੋ।",
+how:"ਕੰਮ ਕਿਵੇਂ ਹੁੰਦਾ ਹੈ",step1:"ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ",step1desc:"ਦੱਸੋ ਤੁਹਾਨੂੰ ਕਿਹੜੀ ਸੇਵਾ ਚਾਹੀਦੀ ਹੈ।",step2:"ਆਪਣੀ ਲੋੜ ਦੱਸੋ",step2desc:"ਆਪਣੀ ਸਥਿਤੀ ਅਤੇ ਦੇਸ਼ ਬਾਰੇ ਦੱਸੋ।",step3:"ਮਾਰਗਦਰਸ਼ਨ ਲਵੋ",step3desc:"ਅਸੀਂ ਤੁਹਾਨੂੰ ਅਗਲੇ ਕਦਮ ਸਮਝਾਵਾਂਗੇ।",
+contacttitle:"ਆਪਣੀ ਲੋੜ ਬਾਰੇ ਗੱਲ ਕਰੋ",contactdesc:"ਦਸਤਾਵੇਜ਼ਾਂ ਅਤੇ ਯਾਤਰਾ ਬਾਰੇ ਪੁੱਛਗਿੱਛ ਲਈ ਸੰਪਰਕ ਕਰੋ।",
+tagline:"ਯੂਰਪ ਵਿੱਚ ਕਿਤੇ ਵੀ — ਤੁਹਾਡਾ ਦਸਤਾਵੇਜ਼ੀ ਸਾਥੀ",
+disclaimer:"ਇਹ ਇੱਕ ਸੁਤੰਤਰ ਸਹਾਇਤਾ ਸੇਵਾ ਹੈ। ਸਾਡਾ ਕਿਸੇ ਸਰਕਾਰ, ਦੂਤਾਵਾਸ ਜਾਂ ਕੌਂਸਲੇਟ ਨਾਲ ਸੰਬੰਧ ਨਹੀਂ ਹੈ। ਅਰਜ਼ੀ ਮਨਜ਼ੂਰ ਹੋਣ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਦਿੱਤੀ ਜਾਂਦੀ। ਅੰਤਿਮ ਫੈਸਲਾ ਸੰਬੰਧਿਤ ਸਰਕਾਰੀ ਅਧਿਕਾਰੀ ਕਰਦੇ ਹਨ।"
+},
+pt: {
+home:"Início",services:"Serviços",countries:"Países",travel:"Viagens",contact:"Contacto",
+eyebrow:"O SEU PARCEIRO DE DOCUMENTAÇÃO – EM TODA A EUROPA",
+headline:"A Sua Jornada Global Começa Aqui",
+intro:"Assistência de confiança em documentação e viagens, do Punjab à Europa. Ajudamos a tornar a sua jornada internacional mais simples.",
+explore:"Ver Serviços",getintouch:"Contacte-nos",
+ourstory:"A NOSSA JORNADA",storytitle:"Do Punjab à Europa",
+storytext:"O nosso objetivo é ligar pessoas a serviços fiáveis de assistência documental e viagens. Do Punjab e da Índia a Portugal, Alemanha e toda a Europa, ajudamos os clientes a compreender os processos de candidatura e os requisitos documentais.",
+storytext2:"Atenção personalizada, orientação clara e apoio internacional — tudo num só lugar.",
+servicetitle:"Os Nossos Serviços",servicesub:"Assistência para documentos, candidaturas e necessidades de viagem.",
+india:"Serviços para Punjab e Índia",indiadesc:"Assistência em passaportes indianos, renovação, cartão OCI, PCC, certificado de entrega, vistos e documentação consular.",
+portugal:"Serviços em Portugal",portugaldesc:"Orientação AIMA, NIF, NISS, SNS, IRS, Finanças, registo civil e documentação.",
+germany:"Serviços na Alemanha",germanydesc:"Orientação para Anmeldung, informação sobre Tax ID, documentação de cidadãos da UE e certificados.",
+europe:"Assistência em Toda a Europa",europedesc:"Passaporte indiano, OCI, PCC, apoio consular, traduções e documentação em toda a Europa.",
+translation:"Tradução e Apostila",translationdesc:"Informações sobre traduções, certidões, apostila e legalização.",
+personal:"Assistência Personalizada",personaldesc:"Contacte-nos para explicar as suas necessidades e receber orientação.",
+where:"Apoio Além-Fronteiras",whereintro:"Apoio que liga a Índia à Europa.",
+traveltitle:"Serviços de Viagem",travelsub:"Conte-nos os seus planos de viagem e solicite assistência.",
+flights:"Pedidos de Voos",flightdesc:"Pedidos de voos só de ida, ida e volta e várias cidades.",
+hotels:"Pedidos de Hotéis",hoteldesc:"Informações sobre hotéis, destinos e alojamento.",
+packages:"Pacotes de Férias",packagedesc:"Contacte-nos sobre férias e pacotes de viagem.",
+how:"Como Funciona",step1:"Contacte-nos",step1desc:"Diga-nos de que serviço precisa.",step2:"Partilhe os Seus Requisitos",step2desc:"Explique a sua situação e o país.",step3:"Receba Orientação",step3desc:"Explicamos a assistência e os próximos passos.",
+contacttitle:"Vamos Falar Sobre as Suas Necessidades",contactdesc:"Contacte a nossa equipa para pedidos sobre documentos e viagens.",
+tagline:"O Seu Parceiro de Documentação – Em Toda a Europa",
+disclaimer:"Serviço independente de assistência. Não somos afiliados a qualquer governo, embaixada ou consulado. Não garantimos a aprovação de candidaturas. As decisões finais pertencem às autoridades oficiais competentes."
+},
+de: {
+home:"Startseite",services:"Leistungen",countries:"Länder",travel:"Reisen",contact:"Kontakt",
+eyebrow:"IHR DOKUMENTENPARTNER – ÜBERALL IN EUROPA",
+headline:"Ihre internationale Reise beginnt hier",
+intro:"Zuverlässige Unterstützung bei Dokumenten und Reiseanfragen – vom Punjab bis nach Europa. Wir helfen Ihnen bei Ihrem internationalen Weg.",
+explore:"Leistungen ansehen",getintouch:"Kontakt aufnehmen",
+ourstory:"UNSER WEG",storytitle:"Vom Punjab nach Europa",
+storytext:"Unser Ziel ist es, Menschen mit zuverlässiger Unterstützung bei Dokumenten und Reisen zu verbinden. Vom Punjab und Indien bis nach Portugal, Deutschland und ganz Europa helfen wir Kunden, Antragsverfahren und Dokumentanforderungen zu verstehen.",
+storytext2:"Persönliche Betreuung, klare Orientierung und internationale Unterstützung — alles an einem Ort.",
+servicetitle:"Unsere Leistungen",servicesub:"Unterstützung bei Dokumenten, Anträgen und Reiseanfragen.",
+india:"Punjab- und Indien-Services",indiadesc:"Unterstützung bei indischen Pässen, Verlängerungen, OCI-Karten, PCC, Passabgabe, Visa und konsularischen Dokumenten.",
+portugal:"Portugal-Services",portugaldesc:"AIMA-Orientierung, NIF, NISS, SNS, IRS, Finanças, Personenstandsregister und Dokumentenhilfe.",
+germany:"Deutschland-Services",germanydesc:"Anmeldung-Orientierung, Informationen zur Steuer-ID, EU-Bürgerdokumente und Bescheinigungen.",
+europe:"Europaweite Unterstützung",europedesc:"Indischer Pass, OCI, PCC, konsularische Unterstützung, Übersetzungen und Dokumentenanfragen in Europa.",
+translation:"Übersetzung und Apostille",translationdesc:"Informationen zu Übersetzungen, Urkunden, Apostillen und Beglaubigungen.",
+personal:"Persönliche Unterstützung",personaldesc:"Kontaktieren Sie uns und erklären Sie uns Ihr Anliegen.",
+where:"Unterstützung über Ländergrenzen hinweg",whereintro:"Wir verbinden Indien mit Europa.",
+traveltitle:"Reiseservices",travelsub:"Teilen Sie uns Ihre Reisepläne mit und fragen Sie nach Unterstützung.",
+flights:"Fluganfragen",flightdesc:"Anfragen für einfache Flüge, Hin- und Rückflüge sowie Multi-City-Reisen.",
+hotels:"Hotelanfragen",hoteldesc:"Fragen zu Hotels, Reisezielen und Unterkünften.",
+packages:"Urlaubspakete",packagedesc:"Kontaktieren Sie uns zu Urlaub und Reisepaketen.",
+how:"So funktioniert es",step1:"Kontaktieren Sie uns",step1desc:"Teilen Sie uns mit, welche Leistung Sie benötigen.",step2:"Teilen Sie Ihre Anforderungen",step2desc:"Erklären Sie Ihre Situation und Ihr Land.",step3:"Erhalten Sie Orientierung",step3desc:"Wir erklären die Unterstützung und die nächsten Schritte.",
+contacttitle:"Sprechen wir über Ihr Anliegen",contactdesc:"Kontaktieren Sie unser Team für Dokumenten- und Reiseanfragen.",
+tagline:"Ihr Dokumentenpartner – Überall in Europa",
+disclaimer:"Unabhängiger Unterstützungsdienst. Wir sind keiner Regierung, Botschaft oder einem Konsulat angeschlossen. Wir garantieren keine Genehmigung von Anträgen. Die endgültigen Entscheidungen treffen die zuständigen Behörden."
+}
+};
+
+const languageSelect = document.getElementById("language");
+
+function changeLanguage(language) {
+  const words = translations[language] || translations.en;
+  document.querySelectorAll("[data-t]").forEach(element => {
+    const key = element.getAttribute("data-t");
+    if (words[key]) element.textContent = words[key];
+  });
+  document.documentElement.lang = language;
+  localStorage.setItem("ramgarhia-language", language);
+}
+
+languageSelect.addEventListener("change", event => {
+  changeLanguage(event.target.value);
+});
+
+const savedLanguage = localStorage.getItem("ramgarhia-language") || "en";
+languageSelect.value = savedLanguage;
+changeLanguage(savedLanguage);
+</script>
+
 </body>
 </html>

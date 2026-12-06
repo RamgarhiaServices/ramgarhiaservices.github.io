@@ -1,68 +1,87 @@
-Ramgarhia International Services
 
-Your Document Partner – Anywhere in Europe
+# RAMGARHIA INTERNATIONAL SERVICES
 
-Welcome to Ramgarhia International Services, an independent document and application assistance service based in Frankfurt am Main, Germany.
+### Your Document Partner – Anywhere in Europe
 
-We help customers with document guidance, application support and travel enquiries across India, Portugal, Germany and other European countries.
+**From Punjab to Europe – Your Trusted International Services Partner**
 
-🌍 Our Services
+🌐 **Official Website:** https://ramgarhiaservices.github.io/
 
-🇮🇳 India & Indian Consular Services
+---
 
-* New Indian Passport Assistance
-* Passport Renewal and Re-issue
-* Lost or Damaged Passport Assistance
-* OCI New Card and Renewal Assistance
-* Police Clearance Certificate (PCC)
-* Passport Surrender Assistance
-* Indian Visa and Consular Documentation Assistance
+## About Us
 
-🇵🇹 Portugal Services
+Ramgarhia International Services provides independent assistance with document applications, administrative guidance and travel enquiries.
 
-* AIMA Application and Renewal Assistance
-* NIF, NISS and SNS Guidance
-* IRS and Finanças Assistance
-* Residence Documentation Support
-* Birth and Marriage Certificate Assistance
-* Translation and Apostille Assistance
+We aim to connect customers from Punjab and India with Portugal, Germany and other European countries.
 
-🇩🇪 Germany Services
+## Our Services
 
-* Anmeldung Guidance
-* Tax ID Information
-* EU Citizen Documentation Guidance
-* Passport, OCI and PCC Assistance
-* Translation and Certificate Enquiries
+### 🇮🇳 India & Punjab
+- Indian Passport Assistance
+- Passport Renewal and Re-issue
+- OCI Card Assistance
+- Police Clearance Certificate (PCC)
+- Passport Surrender Assistance
+- Indian Visa and Consular Documentation
 
-✈️ Travel Services
+### 🇵🇹 Portugal
+- AIMA Application Guidance
+- NIF and NISS Assistance
+- SNS Information
+- IRS and Finanças Assistance
+- Civil Registry and Document Support
 
-* Flight Booking Enquiries
-* Hotel Booking Enquiries
-* Holiday and Travel Packages
+### 🇩🇪 Germany
+- Anmeldung Guidance
+- Tax ID Information
+- EU Citizen Documentation Guidance
+- Certificate and Document Assistance
 
-📱 Contact Us
+### 🌍 Other European Countries
+- Indian Passport and OCI Assistance
+- PCC and Consular Documentation
+- Translation and Apostille Enquiries
+- General Document Assistance
 
-Portugal WhatsApp: +351 920011961
+### ✈️ Travel Services
+- Flight Booking Enquiries
+- Hotel Booking Enquiries
+- Holiday and Travel Package Enquiries
+
+## Languages
+
+Our website supports:
+
+- 🇬🇧 English
+- 🇮🇳 Punjabi
+- 🇵🇹 Portuguese
+- 🇩🇪 German
+
+## Contact Us
+
+**Portugal WhatsApp:** +351 920011961
+
 https://wa.me/351920011961
 
-Germany WhatsApp: +49 17634251299
+**Germany WhatsApp:** +49 17634251299
+
 https://wa.me/4917634251299
 
-🌐 Website Languages
+## Website Technology
 
-* English
-* Punjabi
-* German
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Mobile and Desktop Design
+- GitHub Pages Hosting
 
-📍 Location
+## Important Notice
 
-Frankfurt am Main, Germany
+Ramgarhia International Services is an independent assistance service. We are not affiliated with any government, embassy, consulate or immigration authority.
 
-⚠️ Important Disclaimer
+We do not guarantee approval of applications. Final decisions are made by the relevant official authorities.
 
-Ramgarhia International Services is an independent assistance service and is not affiliated with any government, embassy, consulate or immigration authority. We do not guarantee application approval. Final decisions are made by the relevant official authorities.
-
-⸻
+---
 
 © 2026 Ramgarhia International Services. All rights reserved.
